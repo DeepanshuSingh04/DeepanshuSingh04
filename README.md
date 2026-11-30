@@ -9,7 +9,7 @@
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-10B981?style=flat-square&logo=googlechrome&logoColor=white)](YOUR_PORTFOLIO_LINK)
+[![Portfolio](https://img.shields.io/badge/Portfolio-10B981?style=flat-square&logo=googlechrome&logoColor=white)](https://portfolio-coral-ten-os4lir744a.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0F766E?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/deepanshu--singh)
 [![Email](https://img.shields.io/badge/Email-F59E0B?style=flat-square&logo=gmail&logoColor=white)](mailto:deepanshusingh202206@gmail.com)
 ![Profile Views](https://komarev.com/ghpvc/?username=DeepanshuSingh04&style=flat-square&color=065F46&label=VIEWS)
@@ -22,9 +22,9 @@
 ## 👋 About Me
 
 - 🎓 Final-year **B.Tech CSE** student at IMS Engineering College, and **SDE Intern at CarvSol** (built a workforce platform's frontend and cut data-fetching time by **30%**)
+- 🏆 **Top 100** out of 3,200+ on GeeksforGeeks, **250+ LeetCode problems**, and a **Smart India Hackathon** participant
 - 🤖 I build **AI agents and multi-agent systems** with **LangChain and LangGraph**, backed by **MERN microservices**, JWT and Redis
 - 🏗️ Built **FresherAI** (5 microservices + API gateway), **QueryPilot**, **Moodify** and **RentEase**
-- 🏆 **Top 100** out of 3,200+ on GeeksforGeeks, **250+ LeetCode problems**, and a **Smart India Hackathon** participant
 - 🌱 Currently learning **Python, SQL and Data Engineering**, and open to **Software Engineer / Gen AI roles (2027)**
 
 

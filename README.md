@@ -1,33 +1,30 @@
 <!-- Banner -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Deepanshu%20Singh&fontSize=48&fontAlignY=36&desc=Full%20Stack%20%C2%B7%20Gen%20AI%20Engineer&descAlignY=58&descSize=18" alt="banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:134e4a,100:10b981&height=110&section=header&text=Deepanshu%20Singh&fontSize=34&fontColor=ecfdf5&fontAlignY=40&desc=Full%20Stack%20%C2%B7%20Gen%20AI%20Engineer&descAlignY=65&descSize=14&descColor=a7f3d0" alt="banner" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=00E5FF&center=true&vCenter=true&width=620&lines=Building+AI+agents+that+actually+do+things;Full+Stack+%7C+MERN+%2B+LangChain+%2B+LangGraph;250%2B+DSA+problems+solved;Currently+levelling+up+Python+%26+SQL" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&pause=1200&color=34D399&center=true&vCenter=true&width=480&height=30&lines=Building+AI+agents+that+actually+do+things;Full+Stack+%7C+MERN+%2B+LangChain+%2B+LangGraph;250%2B+DSA+problems+solved;Currently+levelling+up+Python+%26+SQL" alt="typing" />
 </a>
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-00E5FF?style=for-the-badge&logo=googlechrome&logoColor=black)](YOUR_PORTFOLIO_LINK)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_LINK)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:deepanshusingh202206@gmail.com)
-![Profile Views](https://komarev.com/ghpvc/?username=USERNAME&style=for-the-badge&color=7C3AED&label=VIEWS)
+[![Portfolio](https://img.shields.io/badge/Portfolio-10B981?style=flat-square&logo=googlechrome&logoColor=white)](YOUR_PORTFOLIO_LINK)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0F766E?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/deepanshu--singh)
+[![Email](https://img.shields.io/badge/Email-F59E0B?style=flat-square&logo=gmail&logoColor=white)](mailto:deepanshusingh202206@gmail.com)
+![Profile Views](https://komarev.com/ghpvc/?username=DeepanshuSingh04&style=flat-square&color=065F46&label=VIEWS)
 
 </div>
 
 ---
 
+
 ## 👋 About Me
 
-
-
-- 🤖 I build **AI agents and multi-agent workflows** with LangChain and LangGraph
-- 🧱 I design **microservices backends** with secure auth (JWT, Redis)
-- 🏆 **Top 100** programmers out of 3,200+ on GeeksforGeeks at my institute
-- 🧩 **250+ problems** solved on LeetCode
-- 🚀 Took part in **Smart India Hackathon** and other hackathons
-
-
+- 🎓 Final-year **B.Tech CSE** student at IMS Engineering College, and **SDE Intern at CarvSol** (built a workforce platform's frontend and cut data-fetching time by **30%**)
+- 🤖 I build **AI agents and multi-agent systems** with **LangChain and LangGraph**, backed by **MERN microservices**, JWT and Redis
+- 🏗️ Built **FresherAI** (5 microservices + API gateway), **QueryPilot**, **Moodify** and **RentEase**
+- 🏆 **Top 100** out of 3,200+ on GeeksforGeeks, **250+ LeetCode problems**, and a **Smart India Hackathon** participant
+- 🌱 Currently learning **Python, SQL and Data Engineering**, and open to **Software Engineer / Gen AI roles (2027)**
 
 
